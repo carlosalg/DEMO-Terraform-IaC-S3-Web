@@ -1,0 +1,11 @@
+.terraform
+
+*.tfstate.backup
+
+.terraform.lock.hcl
+
+.terraform/
+
+terraform.tfstate.*
+
+*.out

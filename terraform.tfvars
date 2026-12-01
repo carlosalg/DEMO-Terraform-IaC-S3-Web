@@ -1,0 +1,1 @@
+namebucket = "my-tf-test-bucket-carloslopez"
